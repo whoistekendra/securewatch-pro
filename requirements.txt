@@ -1,0 +1,52 @@
+# ──────────────────────────────────────────────
+# Core Framework
+# ──────────────────────────────────────────────
+paramiko>=3.4.0            # SSH encrypted transport
+requests>=2.31.0           # HTTP API calls
+urllib3>=2.1.0             # HTTP connection pooling
+pyyaml>=6.0.1              # YAML config & rule parsing
+python-dotenv>=1.0.0       # .env secrets management
+cryptography>=41.0.0       # Key management & data integrity
+
+# ──────────────────────────────────────────────
+# Data & Storage
+# ──────────────────────────────────────────────
+sqlalchemy>=2.0.23         # ORM — SQLite & PostgreSQL abstraction
+psycopg2-binary>=2.9.9     # PostgreSQL async driver
+alembic>=1.13.0            # Database schema migrations
+
+# ──────────────────────────────────────────────
+# Alerting
+# ──────────────────────────────────────────────
+sendgrid>=6.11.0           # Email via SendGrid API
+twilio>=8.10.0             # SMS via Twilio API
+jinja2>=3.1.2              # HTML email & report templating
+
+# ──────────────────────────────────────────────
+# Scheduling & Concurrency
+# ──────────────────────────────────────────────
+schedule>=1.2.1            # Job scheduling (reports, feed refresh)
+concurrent-log-handler>=0.9.25  # Thread-safe log rotation
+
+# ──────────────────────────────────────────────
+# IP Intelligence & Geo
+# ──────────────────────────────────────────────
+ipaddress>=1.0.23          # IP parsing & CIDR validation
+maxminddb>=2.4.0           # MaxMind GeoLite2 local DB reader
+geoip2>=4.7.0              # MaxMind GeoIP2 Python client
+
+# ──────────────────────────────────────────────
+# Display & Reporting
+# ──────────────────────────────────────────────
+colorlog>=6.8.0            # Colored structured console output
+tabulate>=0.9.0            # ASCII table formatting
+matplotlib>=3.8.0          # Charts in HTML reports
+weasyprint>=60.0           # HTML → PDF report export
+
+# ──────────────────────────────────────────────
+# Testing
+# ──────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0          # Coverage reporting
+pytest-mock>=3.12.0        # Mock fixtures
+freezegun>=1.4.0           # Time-travel for sliding window tests
