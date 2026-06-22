@@ -18,6 +18,8 @@ Think of it as a **24/7 security guard for your system** 🔐
 
 ---
 
+Monitors system logs continuously, in real-time . Detects threats and anomalies as they happen . Sends instant alerts via Email & SMS the moment something's wrong . Keeps you constantly aware of your system's security status, instead of finding out too late
+
 ## 🚨 The Problem It Solves
 
 Most systems get attacked silently — and nobody notices until 
